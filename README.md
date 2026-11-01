@@ -1,5 +1,6 @@
 # scaleway-mcp
 
+[![npm](https://img.shields.io/npm/v/@e-sensia/scaleway-mcp.svg?label=npm&logo=npm)](https://www.npmjs.com/package/@e-sensia/scaleway-mcp)
 [![npm](https://img.shields.io/npm/v/@e-sensia/scaleway-mcp/next?label=npm%20%40next&logo=npm)](https://www.npmjs.com/package/@e-sensia/scaleway-mcp)
 [![license](https://img.shields.io/npm/l/@e-sensia/scaleway-mcp.svg)](LICENSE)
 
